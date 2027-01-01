@@ -12,6 +12,8 @@ In this file noteworthy changes of new releases of pyLife are documented since
   to avoid the `PytestRemovedIn10Warning` deprecation in pytest 9.1
 * Fix `utils.histogram.rebin_histogram()` returning an object dtype series with
   `nan_default=True` for empty target bins with pandas-3.1.
+* Give 15-node wedges the VTK type of a linear wedge in `mesh.vtk_data()`, which
+  passes only their 6 corner nodes (#266)
 
 ### Improvments
 

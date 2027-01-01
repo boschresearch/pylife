@@ -311,7 +311,7 @@ class Mesh(PlainMesh):
         6: (6, 13),   # wedge lin
         8: (8, 12),   # hex lin
         10: (4, 10),  # tet quad
-        15: (6, 26),  # tet wedge
+        15: (6, 13),  # wedge quad
         20: (8, 12),  # hex quad
     }
 
